@@ -73,6 +73,7 @@ Claude Code skills are directory-based: each skill needs a `SKILL.md` entrypoint
 |-------|------|-------------|
 | `product-manager` | [skills/Geek-skills-product-manager](skills/Geek-skills-product-manager/SKILL.md) | PRD writing, requirement analysis, and product strategy |
 | `wechat-article-writer` | [skills/Geek-skills-wechat-article-writer](skills/Geek-skills-wechat-article-writer/SKILL.md) | Multi-style WeChat article writing |
+| `wechat-cover-master` | [skills/Geek-skills-wechat-cover-master](skills/Geek-skills-wechat-cover-master/SKILL.md) | WeChat cover art direction, typography, and visual QA (V3) |
 | `ppt-designer` | [skills/Geek-skills-ppt-designer](skills/Geek-skills-ppt-designer/SKILL.md) | PPT structure, layout, and visual hierarchy |
 | `notion-infographic` | [skills/Geek-skills-notion-infographic](skills/Geek-skills-notion-infographic/SKILL.md) | Outline → PPTX or Notion-style infographic prompts (v2 pipeline) |
 | `podcast-generator` | [skills/Geek-skills-podcast-generator](skills/Geek-skills-podcast-generator/SKILL.md) | Volcano Engine dual-speaker AI podcast generator |
@@ -103,7 +104,7 @@ Claude Code skills are directory-based: each skill needs a `SKILL.md` entrypoint
 
 ## License
 
-MIT
+MIT. The [WeChat Cover Master V3 package](skills/Geek-skills-wechat-cover-master/README.md#provenance-and-licensing) is archived separately; this repository notice does not grant a license to that package or its example imagery.
 
 ---
 
@@ -182,6 +183,7 @@ Claude Code 的 skill 以目录为单位组织：每个 skill 至少包含一个
 |------|------|------|
 | `product-manager` | [skills/Geek-skills-product-manager](skills/Geek-skills-product-manager/SKILL.md) | PRD 创作、需求分析与产品策略 |
 | `wechat-article-writer` | [skills/Geek-skills-wechat-article-writer](skills/Geek-skills-wechat-article-writer/SKILL.md) | 多风格微信公众号文章创作 |
+| `wechat-cover-master` | [skills/Geek-skills-wechat-cover-master](skills/Geek-skills-wechat-cover-master/SKILL.md) | 微信公众号封面设计、标题艺术字与视觉验收（V3） |
 | `ppt-designer` | [skills/Geek-skills-ppt-designer](skills/Geek-skills-ppt-designer/SKILL.md) | PPT 结构设计、排版与视觉层次 |
 | `notion-infographic` | [skills/Geek-skills-notion-infographic](skills/Geek-skills-notion-infographic/SKILL.md) | 大纲 → PPTX 或 Notion 手绘风信息图（v2 Pipeline） |
 | `podcast-generator` | [skills/Geek-skills-podcast-generator](skills/Geek-skills-podcast-generator/SKILL.md) | 火山引擎双人 AI 播客生成 |

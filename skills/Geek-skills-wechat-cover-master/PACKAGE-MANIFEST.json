@@ -1,0 +1,160 @@
+{
+  "name": "wechat-cover-master",
+  "version": "3.0.0",
+  "source_archive": "WeChat-Cover-Master-V3.zip",
+  "source_archive_sha256": "17a13b4105ac6946deb92fe83afd842b6d5fa502f01f441993db5dfcef2c387a",
+  "file_count": 37,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 754
+    },
+    {
+      "path": "README.md",
+      "bytes": 4274
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 10649
+    },
+    {
+      "path": "examples/01-ai-enterprise.md",
+      "bytes": 737
+    },
+    {
+      "path": "examples/02-insurance-recruitment.md",
+      "bytes": 720
+    },
+    {
+      "path": "examples/03-founder-interview.md",
+      "bytes": 658
+    },
+    {
+      "path": "examples/04-google-ai-pro-region-postmortem.md",
+      "bytes": 2719
+    },
+    {
+      "path": "examples/benchmarks/google-region-v3-art-direction.md",
+      "bytes": 1568
+    },
+    {
+      "path": "examples/benchmarks/google-region-v3.md",
+      "bytes": 1574
+    },
+    {
+      "path": "examples/benchmarks/google-region-v3.png",
+      "bytes": 985766
+    },
+    {
+      "path": "examples/benchmarks/qa-review/center_crop.png",
+      "bytes": 823322
+    },
+    {
+      "path": "examples/benchmarks/qa-review/grayscale.png",
+      "bytes": 346818
+    },
+    {
+      "path": "examples/benchmarks/qa-review/thumbnail_25.png",
+      "bytes": 87918
+    },
+    {
+      "path": "references/creative-decision.md",
+      "bytes": 1688
+    },
+    {
+      "path": "references/design-system.md",
+      "bytes": 2626
+    },
+    {
+      "path": "references/generation/integrated-generation.md",
+      "bytes": 3084
+    },
+    {
+      "path": "references/layouts/layout-library.md",
+      "bytes": 2916
+    },
+    {
+      "path": "references/narrative-archetypes.md",
+      "bytes": 1990
+    },
+    {
+      "path": "references/poster-art-direction.md",
+      "bytes": 884
+    },
+    {
+      "path": "references/qa/scorecard-v3.md",
+      "bytes": 1738
+    },
+    {
+      "path": "references/qa-checklist.md",
+      "bytes": 2661
+    },
+    {
+      "path": "references/style-selection.md",
+      "bytes": 3604
+    },
+    {
+      "path": "references/styles/business-luxury.md",
+      "bytes": 768
+    },
+    {
+      "path": "references/styles/culture-lifestyle.md",
+      "bytes": 726
+    },
+    {
+      "path": "references/styles/finance-news.md",
+      "bytes": 734
+    },
+    {
+      "path": "references/styles/human-interview.md",
+      "bytes": 763
+    },
+    {
+      "path": "references/styles/knowledge-visual.md",
+      "bytes": 712
+    },
+    {
+      "path": "references/styles/minimal-editorial.md",
+      "bytes": 738
+    },
+    {
+      "path": "references/styles/technology-future.md",
+      "bytes": 755
+    },
+    {
+      "path": "references/text-image-relations.md",
+      "bytes": 1919
+    },
+    {
+      "path": "references/title-visualization.md",
+      "bytes": 1351
+    },
+    {
+      "path": "references/typography/typography-art.md",
+      "bytes": 3589
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 15
+    },
+    {
+      "path": "scripts/README.md",
+      "bytes": 859
+    },
+    {
+      "path": "scripts/poster_compose.py",
+      "bytes": 7155
+    },
+    {
+      "path": "scripts/qa_cover.py",
+      "bytes": 2598
+    },
+    {
+      "path": "scripts/wechat_cover.py",
+      "bytes": 7382
+    }
+  ],
+  "proposed_repository": "EvolutionWayen/ClaudeSkills",
+  "proposed_path": "skills/Geek-skills-wechat-cover-master",
+  "license_status": "No root LICENSE file was present in the supplied archive; confirm rights before assigning a license."
+}
